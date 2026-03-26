@@ -10,9 +10,6 @@ variable "env" {
   
 }
 
-variable "component" {
-  default = {}
-}
 
 variable "public_subnet_cidr" {
   
@@ -23,5 +20,10 @@ variable "private_subnet_cidr" {
 }
 
 variable "database_subnet_cidr" {
+  
+}
+
+variable "is_peering_required" {
+    default = false
   
 }
